@@ -189,7 +189,9 @@ html, body {
   text-transform: uppercase;
   margin-bottom: 18px;
   display: inline-block;
-  white-space: nowrap;
+  white-space: normal;
+  max-width: 100%;
+  line-height: 1.5;
 }
 
 .gold-divider {
@@ -354,6 +356,7 @@ html, body {
   position: relative;
   overflow: hidden;
   gap: 8px;
+  font-size: 0.85rem;
 }
 
 .btn-flip-front svg {
@@ -682,5 +685,48 @@ html, body {
   }
   100% {
     left: 120%;
+  }
+}
+
+/* Extra small mobile screen optimizations */
+@media (max-width: 375px) {
+  .app-container {
+    padding: 16px 12px 32px;
+  }
+  
+  .digital-card {
+    padding: 28px 18px;
+  }
+  
+  .brand-name {
+    font-size: 1.85rem;
+  }
+  
+  .brand-subtitle {
+    font-size: 0.65rem;
+    letter-spacing: 0.16em;
+  }
+  
+  .actions-grid-unified {
+    gap: 8px;
+  }
+  
+  .btn-flip-front {
+    font-size: 0.78rem;
+    gap: 6px;
+  }
+  
+  .btn-flip-front svg {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .btn-flip-back {
+    font-size: 0.66rem;
+  }
+  
+  .trust-badge {
+    padding: 5px 10px;
+    font-size: 0.65rem;
   }
 }
